@@ -49,5 +49,4 @@ A small pandas and NumPy project that explores user ratings for 18,800 video gam
 - The year 2021 only goes up to October 15.
 
 ## Data Source
-## Data Source
 [Video Games Data](https://www.kaggle.com/datasets/maso0dahmed/video-games-data) on Kaggle, by maso0dahmed, licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
